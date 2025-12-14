@@ -1,0 +1,67 @@
+# SHADOW Investigation Platform - Python Dependencies
+
+# ============ CORE ============
+flask>=2.3.0
+flask-cors>=4.0.0
+requests>=2.31.0
+aiohttp>=3.9.0
+aiofiles>=23.0.0
+
+# ============ PDF PROCESSING ============
+PyPDF2>=3.0.0
+pdf2image>=1.16.0
+# Requires: apt-get install poppler-utils
+
+# ============ OCR ============
+pytesseract>=0.3.10
+Pillow>=10.0.0
+# Requires: apt-get install tesseract-ocr tesseract-ocr-eng
+
+# ============ DOCUMENT PROCESSING ============
+python-docx>=0.8.11
+beautifulsoup4>=4.12.0
+openpyxl>=3.1.0
+lxml>=4.9.0
+
+# ============ NLP / ENTITY EXTRACTION ============
+spacy>=3.6.0
+# After install: python -m spacy download en_core_web_sm
+
+# ============ VECTOR DATABASE ============
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+# OR use OpenAI embeddings (requires openai package)
+
+# Alternative vector DBs (install one):
+# qdrant-client>=1.6.0
+# weaviate-client>=3.24.0
+# lancedb>=0.1.0
+
+# ============ EMBEDDINGS ============
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# ============ ASYNC/SCRAPING ============
+asyncio>=3.4.3
+httpx>=0.25.0
+tenacity>=8.2.0
+
+# ============ UTILITIES ============
+python-dateutil>=2.8.0
+tqdm>=4.65.0
+click>=8.1.0
+rich>=13.0.0  # Pretty CLI output
+
+# ============ OPTIONAL: API CLIENTS ============
+# anthropic>=0.7.0  # For Claude API
+# openai>=1.0.0     # For OpenAI embeddings
+
+# ============ OPTIONAL: GRAPH VISUALIZATION ============
+# networkx>=3.1.0
+# pyvis>=0.3.0
+
+# ============ DEVELOPMENT ============
+# pytest>=7.4.0
+# black>=23.0.0
+# mypy>=1.5.0

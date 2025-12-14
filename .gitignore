@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector DB
+chroma_db/
+*.index
+
+# Downloads
+foia_downloads/
+downloads/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.local
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Test
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build
+*.pyc
+*.pyo
+__pycache__
+
+# Secrets - NEVER COMMIT
+*_secret*
+*_key*
+credentials.json
+token.json
